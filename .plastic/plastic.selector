@@ -1,0 +1,4 @@
+repository "DiceRoll-smarrtifaasignment/DiceRoll-smarrtifaasignment@13469520916738@cloud"
+  path "/"
+    br "/main"
+    co "/main"
